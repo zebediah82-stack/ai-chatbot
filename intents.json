@@ -1,0 +1,125 @@
+{
+  "intents": [
+
+    {
+      "tag": "greeting",
+      "patterns": ["Hello", "Hi", "Hey", "Good morning", "Good evening", "Howdy", "What's up"],
+      "responses": [
+        "Hello! I can answer your questions or give you the latest news. What would you like to know?",
+        "Hi there! Ask me anything — support questions or today's top news.",
+        "Hey! How can I help you today?"
+      ]
+    },
+
+    {
+      "tag": "goodbye",
+      "patterns": ["Bye", "Goodbye", "See you", "Thanks bye", "That's all", "Exit", "Quit"],
+      "responses": [
+        "Goodbye! Stay informed and stay safe!",
+        "See you later! Come back anytime for the latest news.",
+        "Bye! Have a great day!"
+      ]
+    },
+
+    {
+      "tag": "thanks",
+      "patterns": ["Thank you", "Thanks", "That's helpful", "Appreciate it", "Great", "Awesome"],
+      "responses": [
+        "You're welcome!",
+        "Happy to help!",
+        "Anytime! Let me know if you need anything else."
+      ]
+    },
+
+    {
+      "tag": "hours",
+      "patterns": ["What are your hours?", "When are you open?", "Working hours", "Business hours", "What time do you open"],
+      "responses": ["We are open from 9 AM to 6 PM, Monday to Friday."]
+    },
+
+    {
+      "tag": "location",
+      "patterns": ["Where are you located?", "Your address", "Where is your office", "Location", "Where can I find you"],
+      "responses": ["Our office is located in Gangtok, Sikkim, India."]
+    },
+
+    {
+      "tag": "contact",
+      "patterns": ["How can I contact you?", "Support email", "Contact support", "How do I reach you", "Phone number"],
+      "responses": ["You can contact us at support@example.com or call us at +91-XXXXXXXXXX."]
+    },
+
+    {
+      "tag": "news",
+      "patterns": ["Latest news", "What's happening", "Today's news", "News today", "Any news", "Tell me the news", "What is happening in the world"],
+      "responses": [
+        "Here are today's top stories (March 14, 2026):\n\n1. Middle East Conflict: US-Israeli military operations in Iran continue into week 3. Over 1,400 casualties reported in Iran. Oil prices crossed $100/barrel.\n\n2. AI News: OpenAI surpasses $25B in annual revenue. Anthropic approaches $19B. Meta unveiled 4 new custom AI chips.\n\n3. India: PM Modi urges calm amid West Asia tensions. LPG prices rising amid supply concerns.\n\n4. Markets: S&P 500 fell 0.61% to 6,632 on Friday. Dow dropped 119 points.\n\nAsk me more about any topic — try 'Iran war', 'AI news', 'stock market', or 'India news'!"
+      ]
+    },
+
+    {
+      "tag": "iran_war",
+      "patterns": ["Iran war", "Iran conflict", "US Iran", "Iran news", "Middle East war", "Iran attack", "Israel Iran", "What is happening in Iran"],
+      "responses": [
+        "Iran War Update (March 14, 2026):\n\nThe US-Israeli military operation in Iran is now in its 3rd week (started Feb 28, 2026).\n\n- Over 1,444 people killed and 18,000+ wounded in Iran.\n- Iran's new Supreme Leader Mojtaba Khamenei pledged to continue fighting.\n- The conflict expanded into Lebanon — 800,000+ displaced, 680+ killed.\n- Oil prices above $100/barrel due to Strait of Hormuz disruptions.\n- The US has spent over $10 billion in 2 weeks.\n- Iran withdrew from the 2026 FIFA World Cup.\n- 2 Indians killed in Iranian drone strikes in Oman."
+      ]
+    },
+
+    {
+      "tag": "oil_prices",
+      "patterns": ["Oil prices", "Petrol price", "Fuel price", "Crude oil", "Gas prices", "Energy prices"],
+      "responses": [
+        "Oil Price Update (March 14, 2026):\n\nWest Texas Intermediate crude is trading around $98-100 per barrel — driven by the Iran war and Strait of Hormuz disruptions.\n\nImpact:\n- Rising petrol and diesel prices globally\n- LPG shortage and price surge in India\n- Stagflation fears in the US\n- IEA releasing emergency oil reserves from member countries"
+      ]
+    },
+
+    {
+      "tag": "stock_market",
+      "patterns": ["Stock market", "Share market", "S&P 500", "Nasdaq", "Dow Jones", "Stocks today", "Market news", "Market update"],
+      "responses": [
+        "Stock Market Update (March 14, 2026):\n\n- S&P 500: 6,632.19 (down 0.61% Friday)\n- Nasdaq Composite: 22,105.36 (down 0.93%)\n- Dow Jones: 46,558.47 (down 119 points)\n\nMarkets are down for a 3rd straight week — worst streak in about a year — driven by rising oil prices and Iran war uncertainty.\n\nNotable: Adobe shares fell 8% after CEO Shantanu Narayen announced he will step down."
+      ]
+    },
+
+    {
+      "tag": "ai_news",
+      "patterns": ["AI news", "Artificial intelligence", "ChatGPT", "OpenAI", "Claude", "Anthropic", "Gemini", "Latest AI", "AI update", "AI technology"],
+      "responses": [
+        "AI News (March 2026):\n\n- OpenAI surpassed $25 billion in annual revenue and is considering a public listing in late 2026.\n- Anthropic (makers of Claude) is approaching $19 billion in annual revenue.\n- Meta unveiled 4 new custom AI chip generations: MTIA 300, 400, 450, and 500.\n- Google expanded 'AI Mode' in Search — users can now write documents and build tools directly.\n- Apple announced a redesigned AI-powered Siri (iOS 26.4) powered by Google's Gemini model.\n- Atlassian laid off 1,600 employees (10%) to redirect resources toward AI.\n- Morgan Stanley warned that a major AI breakthrough could arrive in H1 2026."
+      ]
+    },
+
+    {
+      "tag": "india_news",
+      "patterns": ["India news", "Indian news", "What's happening in India", "India today", "Modi", "Parliament India"],
+      "responses": [
+        "India News (March 14, 2026):\n\n- PM Modi urged calm amid West Asia tensions, saying 'India First' will guide the government.\n- Air India is operating 80+ flights to and from West Asia for Indian nationals.\n- 2 Indians killed in an Iranian drone strike in Oman; 5 Indian fatalities in the region so far.\n- India secured a diplomatic win — Iran granted safe passage to two Indian gas tankers.\n- LPG prices hitting new highs in black markets due to supply disruptions.\n- Parliament is in session: Finance Minister presenting Supplementary Demands for Grants."
+      ]
+    },
+
+    {
+      "tag": "world_cup",
+      "patterns": ["World Cup", "FIFA", "Football news", "Soccer news", "Iran World Cup", "2026 World Cup"],
+      "responses": [
+        "FIFA World Cup 2026 Update:\n\nIran has officially withdrawn from the 2026 FIFA World Cup (co-hosted by USA, Canada, Mexico).\n\nIran's Sports Minister said: 'The players have no safety and conditions for participation simply do not exist.'\n\nPresident Trump said Iran is 'welcome' but it's 'not appropriate for their own life and safety.'"
+      ]
+    },
+
+    {
+      "tag": "technology_news",
+      "patterns": ["Tech news", "Technology news", "Samsung", "Apple", "Google news", "Latest technology", "Tech update"],
+      "responses": [
+        "Tech News (March 2026):\n\n- Samsung Galaxy S26 launched at MWC 2026 with Snapdragon 8 Elite Gen 5 and Galaxy AI features.\n- Apple announced a redesigned AI-powered Siri launching with iOS 26.4.\n- Google expanded AI Mode in Search to all US users — users can build apps directly.\n- NVIDIA partnered with Deloitte to bring AI and robotics into manufacturing.\n- OpenAI secured record $110 billion in funding."
+      ]
+    },
+
+    {
+      "tag": "help",
+      "patterns": ["Help", "What can you do", "What do you know", "Topics", "Menu", "Options", "Commands"],
+      "responses": [
+        "Here is what I can help you with:\n\nNews Topics:\n- 'latest news' — Today's top headlines\n- 'Iran war' — Middle East conflict update\n- 'oil prices' — Current fuel situation\n- 'stock market' — Market update\n- 'AI news' — Latest in artificial intelligence\n- 'India news' — What's happening in India\n- 'World Cup' — FIFA 2026 updates\n- 'tech news' — Technology headlines\n\nSupport:\n- 'hours' — Our working hours\n- 'location' — Where we are\n- 'contact' — How to reach us\n\nJust type your question naturally!"
+      ]
+    }
+
+  ]
+}
